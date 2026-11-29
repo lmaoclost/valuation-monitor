@@ -82,7 +82,7 @@ describe('Global CSS', () => {
       document.head.appendChild(style);
       
       const computed = getComputedStyle(document.documentElement);
-      expect(computed.getPropertyValue('--border').trim()).toBe('rgba(196,163,90,0.15)');
+      expect(computed.getPropertyValue('--border').replace(/\s+/g, '')).toBe('rgba(196,163,90,0.15)');
     });
   });
 
